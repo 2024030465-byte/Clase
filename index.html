@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <title>Estructura de Datos</title>
+  <link rel="stylesheet" href="estilos/index.css">
+</head>
+<body>
+
+  <input type="checkbox" id="menu-toggle">
+
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <h1>Estructura de Datos</h1>
+        <p class="programa-educativo">Licenciatura en Ingeniería en Tecnologías de la Información e Innovación Digital</p>
+      </div>
+
+      <label for="menu-toggle" class="menu-btn"><span></span><span></span><span></span></label>
+      
+      <nav>
+        <a href="#proposito">Propósito</a>
+        <a href="#unidades">Unidades</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#datos" class="dato-solo-movil">Datos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+        <aside id="datos">
+      <h2>Datos de la Asignatura</h2>
+      <div class="info-card-content">
+        <p><strong>Cuatrimestre:</strong><span>Cuarto</span></p>
+        <p><strong>Clave:</strong><span> E-ETD-2</span></p>
+        <p><strong>Créditos:</strong><span>4.69</span></p>
+        <p><strong>Modalidad:</strong><span>Escolarizada</span></p>
+        <p><strong>Horas por semana:</strong><span>5</span></p>
+        <p><strong>Horas totales:</strong><span>75</span></p>
+      </div>
+    </aside>
+
+    <div class="contenido-principal">
+      
+      <section id="proposito">
+        <h2>Propósito de aprendizaje de la asignatura</h2>
+        <p>
+          El estudiante implementará algoritmos que utilicen estructuras de datos para mejorar el rendimiento, 
+          calidad y mantenibilidad de los sistemas informáticos, a través de la modularidad y escalabilidad que 
+          satisfagan las necesidades de la organización.
+        </p>
+      </section>
+
+      <section id="unidades">
+        <h2>Unidades de aprendizaje</h2>
+
+        <!-- Unidad 1 -->
+        <article class="unidad-detalle" id="evolucion">
+          <h3>Unidad I: Conceptos básicos de estructuras de datos orientadas a objetos</h3>
+          <p class="proposito-unidad">
+            <strong>Propósito:</strong> Comprender los fundamentos de los Tipos de Datos Abstractos (TDA), el uso de arreglos y la aplicación de la recursividad para la resolución eficiente de problemas mediante la programación estructurada y orientada a objetos.
+          </p>
+          
+          <h4>Temas de la unidad:</h4>
+          <div class="temas-container">
+            <span class="tema-chip">Tipos de Datos Abstractos (TDA)</span>
+            <span class="tema-chip">Arreglos unidimensionales y multidimensionales</span>
+            <span class="tema-chip">Recursividad</span>
+          </div>
+
+          <ul class="lista-detallada">
+            <li><strong>Tipos de Datos Abstractos (TDA):</strong> Permiten definir estructuras con operaciones bien especificadas, ocultando los detalles de implementación y promoviendo la modularidad del código.</li>
+            <li><strong>Arreglos:</strong> Estructuras de almacenamiento contiguo que permiten manejar colecciones de datos homogéneos de forma eficiente.</li>
+            <li><strong>Recursividad:</strong> Técnica que consiste en que una función se llame a sí misma para resolver problemas que pueden dividirse en subproblemas más pequeños.</li>
+          </ul>
+        </article>
+
+        <!-- Unidad 2 -->
+        <article class="unidad-detalle" id="tipos">
+          <h3>Unidad II: Estructuras de datos básicas</h3>
+          <p class="proposito-unidad">
+            <strong>Propósito:</strong> Implementar estructuras de datos dinámicas como listas, pilas y colas, aplicando métodos de inserción, eliminación y recorrido para optimizar la manipulación de la información en memoria.
+          </p>
+          
+          <h4>Temas de la unidad:</h4>
+          <div class="temas-container">
+            <span class="tema-chip">Modelos de Datos (MD)</span>
+            <span class="tema-chip">Listas Simples y Doblemente Enlazadas</span>
+            <span class="tema-chip">Pilas (Stack)</span>
+            <span class="tema-chip">Colas (Queue)</span>
+          </div>
+
+          <ul class="lista-detallada">
+            <li><strong>Listas:</strong> Estructuras dinámicas que permiten el manejo flexible de elementos mediante enlaces, facilitando inserciones y eliminaciones sin necesidad de reacomodar datos.</li>
+            <li><strong>Pilas:</strong> Estructuras LIFO (Last In, First Out) que gestionan elementos en orden inverso al de inserción, útiles en procesos recursivos y manejo de memoria.</li>
+            <li><strong>Colas:</strong> Estructuras FIFO (First In, First Out) empleadas en la gestión de procesos, tareas o flujos de datos secuenciales.</li>
+          </ul>
+        </article>
+
+        <!-- Unidad 3 -->
+        <article class="unidad-detalle" id="mitos">
+          <h3>Unidad III: Estructuras de datos avanzadas</h3>
+          <p class="proposito-unidad">
+            <strong>Propósito:</strong> Analizar e implementar algoritmos de ordenamiento, árboles binarios y grafos, comprendiendo su importancia en la optimización del rendimiento y la organización de datos complejos.
+          </p>
+          
+          <div class="temas-container">
+            <span class="tema-chip">Algoritmos de Ordenamiento</span>
+            <span class="tema-chip">Árboles Binarios</span>
+            <span class="tema-chip">Grafos</span>
+          </div>
+
+          <ul class="lista-detallada">
+            <li><strong>Ordenación:</strong> Proceso de reorganizar elementos según un criterio definido, optimizando la búsqueda y comparación de datos.</li>
+            <li><strong>Árboles Binarios:</strong> Estructuras jerárquicas que permiten un acceso eficiente a la información mediante nodos y subnodos.</li>
+            <li><strong>Grafos:</strong> Conjuntos de nodos conectados por aristas, útiles para representar relaciones complejas como redes, rutas o sistemas interconectados.</li>
+          </ul>
+        </article>
+
+      </section>
+
+      <section id="multimedia">
+        <h2>Recursos Multimedia</h2>
+        <div class="galeria-multimedia">
+          <figure>
+            <img src="imagenes/PracticadeRecursividad3.png" alt="Diagrama que ilustra el ciclo de vida del desarrollo de software (SDLC)." loading="lazy">
+            <figcaption>Prueba de Recursividad 3</figcaption>
+          </figure>
+
+          <figure>
+            <img src="imagenes/PracticadeRecursividad3.png" alt="Iconos de metodologías ágiles como Scrum y Kanban." loading="lazy">
+            <figcaption>Prueba de recursividad 2</figcaption>
+          </figure>
+          
+          <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Df-sgxGzyTg?si=g_wQ-SF3LyrYMM9s" 
+            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; 
+            picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <figcaption>Pequeño video como guia</figcaption>
+          </div>
+        </div>
+      </section>
+    </div>
+
+
+  </main>
+
+  <footer>
+    <div class="diseño-footer-columnas">
+      <div class="columna-footer">
+        <h4>Sobre la Universidad</h4>
+        <p>Universidad Politecnica De Sinaloa</p>
+        <p>Carretera Municipal Libre Lote Higueras-Km 3, Genaro Estrada, 82199 Mazatlán, Sinaloa Mexico.</p>
+        <p class="mision-universidad">Sapere, dubitare et innovare.</p>
+      </div>
+      <div class="columna-footer">
+        <h4>Enlaces de Interés</h4>
+        <ul>
+          <li><a href="https://upsin.edu.mx/">Página Principal UPSIN</a></li>
+          <li><a href="https://upsin.edu.mx/carreras/">División de carreras</a></li>
+          <li><a href="https://upsin.edu.mx/servicios-bibliotecarios/">Biblioteca</a></li>
+          <li><a href="https://siiaa.mx/index.php/login/login_siiaa">Plataforma SIAA</a></li>
+        </ul>
+      </div>
+      <div class="columna-footer">
+        <h4>Contacto de la Asignatura</h4>
+        <p><strong>Docente:</strong> Francisco Javier Real Angulo</p>
+        <p><strong>Email:</strong> <a href="mailto:freal@upsin.edu.mx">freal@upsin.edu.mx</a></p>
+      </div>
+    </div>
+    <div class="base-footer">
+      <div>
+        <p>&copy; 2025 Universidad Politecnica De Sinaloa Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
